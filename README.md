@@ -5,7 +5,7 @@ iOS app offers to download. It contains no code and no model files.
 
 ## Where the models come from
 
-- The models listed here (YOLO26 detection; pose and segmentation are listed as "coming soon")
+- The models listed here (YOLO26 detection, pose and segmentation)
   **belong to Ultralytics** and are licensed under **AGPL-3.0**.
 - Every entry points at Ultralytics' own GitHub release assets
   (`github.com/ultralytics/assets/releases`). When a user taps "Download" in the app, the file is
