@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "Files are downloaded directly from Ultralytics (github.com/ultralytics/assets releases). Detection entries were checked against Ultralytics' own predictions by dev/models/verify_catalog.py.",
   "models": [
     {
@@ -24,7 +24,7 @@
         "opset": 20,
         "maxBoxErrorPx": 0.0046844482,
         "maxScoreError": 4.8339367e-05,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     },
     {
@@ -48,7 +48,7 @@
         "opset": 20,
         "maxBoxErrorPx": 0.0048828125,
         "maxScoreError": 4.8339367e-05,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     },
     {
@@ -72,7 +72,7 @@
         "opset": 20,
         "maxBoxErrorPx": 0.004989624,
         "maxScoreError": 4.9173832e-05,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     },
     {
@@ -96,7 +96,7 @@
         "opset": 20,
         "maxBoxErrorPx": 0.004760742,
         "maxScoreError": 3.606081e-05,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     },
     {
@@ -120,7 +120,7 @@
         "opset": 20,
         "maxBoxErrorPx": 0.004638672,
         "maxScoreError": 4.8577785e-05,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     },
     {
@@ -129,13 +129,24 @@
       "family": "YOLO26",
       "variant": "Nano",
       "task": "pose",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 1,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-pose.onnx",
       "bytes": 12125856,
-      "sha256": "93fc5e1d6b7690f33b4e1d60d6e9aec1cea14bdbc361bfae11778969be662078"
+      "sha256": "93fc5e1d6b7690f33b4e1d60d6e9aec1cea14bdbc361bfae11778969be662078",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.004638672,
+        "maxScoreError": 4.839897e-05,
+        "date": "2026-12-08",
+        "maxKeypointErrorPx": 0.0005493164
+      }
     },
     {
       "id": "yolo26s-pose",
@@ -143,13 +154,24 @@
       "family": "YOLO26",
       "variant": "Small",
       "task": "pose",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 1,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-pose.onnx",
       "bytes": 41859230,
-      "sha256": "fb46f64578c31a0c38329257912de5bb5021c1c82f339f1c4b6974925c2ff1b8"
+      "sha256": "fb46f64578c31a0c38329257912de5bb5021c1c82f339f1c4b6974925c2ff1b8",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.004890442,
+        "maxScoreError": 3.671646e-05,
+        "date": "2026-12-08",
+        "maxKeypointErrorPx": 0.00061035156
+      }
     },
     {
       "id": "yolo26m-pose",
@@ -157,13 +179,24 @@
       "family": "YOLO26",
       "variant": "Medium",
       "task": "pose",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 1,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-pose.onnx",
       "bytes": 86584953,
-      "sha256": "78fb1a7eeb7b593bf129402b423f97694472901ed370d99a593d058d89a20e58"
+      "sha256": "78fb1a7eeb7b593bf129402b423f97694472901ed370d99a593d058d89a20e58",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.004638672,
+        "maxScoreError": 2.670288e-05,
+        "date": "2026-12-08",
+        "maxKeypointErrorPx": 0.00061035156
+      }
     },
     {
       "id": "yolo26l-pose",
@@ -171,13 +204,24 @@
       "family": "YOLO26",
       "variant": "Large",
       "task": "pose",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 1,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-pose.onnx",
       "bytes": 104235133,
-      "sha256": "ab4e65b1843f052cb0126980e7aa2236406c84e38fd3b3c757eda4d10341edf7"
+      "sha256": "ab4e65b1843f052cb0126980e7aa2236406c84e38fd3b3c757eda4d10341edf7",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.0048828125,
+        "maxScoreError": 2.9206276e-05,
+        "date": "2026-12-08",
+        "maxKeypointErrorPx": 0.00061035156
+      }
     },
     {
       "id": "yolo26x-pose",
@@ -185,13 +229,24 @@
       "family": "YOLO26",
       "variant": "Extra large",
       "task": "pose",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 1,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-pose.onnx",
       "bytes": 230728681,
-      "sha256": "340e020b9488f00b83f052c2a512dae377910361b129733f58b4c1be78e68927"
+      "sha256": "340e020b9488f00b83f052c2a512dae377910361b129733f58b4c1be78e68927",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.004699707,
+        "maxScoreError": 4.7266483e-05,
+        "date": "2026-12-08",
+        "maxKeypointErrorPx": 0.0005187988
+      }
     },
     {
       "id": "yolo26n-seg",
@@ -199,13 +254,24 @@
       "family": "YOLO26",
       "variant": "Nano",
       "task": "segment",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 80,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.onnx",
       "bytes": 11218582,
-      "sha256": "711e0ef837c677ae4006f65fe503a62a6b0529979f4828ed50b674a7482b7d2e"
+      "sha256": "711e0ef837c677ae4006f65fe503a62a6b0529979f4828ed50b674a7482b7d2e",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.004638672,
+        "maxScoreError": 4.7802925e-05,
+        "date": "2026-12-08",
+        "minMaskIoU": 0.9276353
+      }
     },
     {
       "id": "yolo26s-seg",
@@ -213,13 +279,24 @@
       "family": "YOLO26",
       "variant": "Small",
       "task": "segment",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 80,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-seg.onnx",
       "bytes": 41912273,
-      "sha256": "d205b2c489e7cf0cdb183bb23e56dc8a32a79602e8c5b1f5ecb01af0dc6822c3"
+      "sha256": "d205b2c489e7cf0cdb183bb23e56dc8a32a79602e8c5b1f5ecb01af0dc6822c3",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.004760742,
+        "maxScoreError": 4.6789646e-05,
+        "date": "2026-12-08",
+        "minMaskIoU": 0.9230073
+      }
     },
     {
       "id": "yolo26m-seg",
@@ -227,13 +304,24 @@
       "family": "YOLO26",
       "variant": "Medium",
       "task": "segment",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 80,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-seg.onnx",
       "bytes": 94615730,
-      "sha256": "38a6e1140fba87287d5943170975e111872a4a1c489d6209646455ac01081dac"
+      "sha256": "38a6e1140fba87287d5943170975e111872a4a1c489d6209646455ac01081dac",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.0049438477,
+        "maxScoreError": 4.8339367e-05,
+        "date": "2026-12-08",
+        "minMaskIoU": 0.917085
+      }
     },
     {
       "id": "yolo26l-seg",
@@ -241,13 +329,24 @@
       "family": "YOLO26",
       "variant": "Large",
       "task": "segment",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 80,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-seg.onnx",
       "bytes": 112265910,
-      "sha256": "9b539ad883aba3274e3160e3a079f1bc5b8fbd2c0aec57aa9118528d270c36ba"
+      "sha256": "9b539ad883aba3274e3160e3a079f1bc5b8fbd2c0aec57aa9118528d270c36ba",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.0048980713,
+        "maxScoreError": 4.6133995e-05,
+        "date": "2026-12-08",
+        "minMaskIoU": 0.9129824
+      }
     },
     {
       "id": "yolo26x-seg",
@@ -255,13 +354,24 @@
       "family": "YOLO26",
       "variant": "Extra large",
       "task": "segment",
-      "status": "comingSoon",
+      "status": "available",
       "provider": "Ultralytics",
       "license": "AGPL-3.0",
       "dataset": "COCO",
+      "classes": 80,
+      "input": 640,
+      "outputFormat": "endToEnd",
       "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-seg.onnx",
       "bytes": 251680732,
-      "sha256": "f2cb1de3ae835cea37f24fcefdab652ef19ca11df908c00b1635c12897c03d27"
+      "sha256": "f2cb1de3ae835cea37f24fcefdab652ef19ca11df908c00b1635c12897c03d27",
+      "verified": {
+        "ultralytics": "8.4.230",
+        "opset": 20,
+        "maxBoxErrorPx": 0.0049438477,
+        "maxScoreError": 4.6610832e-05,
+        "date": "2026-12-08",
+        "minMaskIoU": 0.8317039
+      }
     }
   ]
 }
