@@ -1,7 +1,10 @@
-# Camera Model Tester: model catalog
+# InferCam: model catalog
 
-This repository holds **only** `catalog.json`: the list of models that the Camera Model Tester
-iOS app offers to download. It contains no code and no model files.
+This repository holds **only** `catalog.json`, the list of models that the InferCam iOS app
+offers to download, and the app's [privacy policy](privacy.html) and [support](support.html)
+pages. It contains no code and no model files.
+
+Contact: infercam.support@gmail.com
 
 ## Where the models come from
 
@@ -22,6 +25,8 @@ iOS app offers to download. It contains no code and no model files.
 ## Why this list is separate
 
 If Ultralytics moves or replaces a file, this list can be fixed without an app update.
+The app always follows this list, also when it is empty: removing an entry here stops new
+downloads of it in every installed app. When editing the list, set `updated` to the current date.
 
 ## Entry format (schema 1)
 

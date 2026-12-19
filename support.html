@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InferCam · Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p class="lang"><a href="#en">English</a> · <a href="#tr">Türkçe</a></p>
+
+<section id="en">
+<h1>InferCam Support</h1>
+<p class="summary">InferCam tests object detection models on your iPhone: on an IP camera, a video, a photo or the phone camera. Everything runs on the phone.</p>
+<p>Questions, problems or ideas: <a href="mailto:infercam.support@gmail.com">infercam.support@gmail.com</a></p>
+
+<h2>The camera does not connect</h2>
+<ul>
+  <li>The phone and the camera must be on the same network (usually the same Wi-Fi).</li>
+  <li>Allow local network access: iOS Settings → InferCam → Local Network.</li>
+  <li>Check the address. It usually looks like <code>rtsp://192.168.1.20:554/stream1</code>; the exact path is in your camera's manual.</li>
+  <li>InferCam supports H.264 and H.265 (HEVC) video over RTSP.</li>
+  <li>Settings → Debug log shows what the camera answered. It never leaves the phone unless you share it.</li>
+</ul>
+
+<h2>Using your own model</h2>
+<ul>
+  <li>InferCam runs ONNX detection models, including ONNX-exported YOLO models (detection, pose and segmentation), with a fixed input size.</li>
+  <li>A PyTorch <code>.pt</code> file must be exported first, for example: <code>yolo export model=best.pt format=onnx imgsz=640 dynamic=False</code></li>
+  <li>Add the <code>.onnx</code> file with “Add model”, or open it from Files or AirDrop with InferCam. A quick check then shows whether the model is ready.</li>
+</ul>
+
+<h2>Downloaded models</h2>
+<p>Models in the list are downloaded directly from their publisher. Each one shows its license before it is downloaded; following the license terms is the user's responsibility.</p>
+
+<h2>Privacy</h2>
+<p>InferCam collects no data. See the <a href="privacy.html">privacy policy</a>.</p>
+</section>
+
+<hr>
+
+<section id="tr" lang="tr">
+<h1>InferCam Destek</h1>
+<p class="summary">InferCam nesne tespit modellerini iPhone'unda dener: IP kamerada, videoda, fotoğrafta ya da telefon kamerasında. Her şey telefonda çalışır.</p>
+<p>Sorular, sorunlar ya da fikirler: <a href="mailto:infercam.support@gmail.com">infercam.support@gmail.com</a></p>
+
+<h2>Kamera bağlanmıyor</h2>
+<ul>
+  <li>Telefon ile kamera aynı ağda olmalı (genellikle aynı Wi-Fi).</li>
+  <li>Yerel ağ iznini aç: iOS Ayarlar → InferCam → Yerel Ağ.</li>
+  <li>Adresi kontrol et. Genellikle <code>rtsp://192.168.1.20:554/stream1</code> gibidir; tam yolu kameranın kılavuzunda yazar.</li>
+  <li>InferCam RTSP üzerinden H.264 ve H.265 (HEVC) görüntüyü destekler.</li>
+  <li>Ayarlar → Hata kaydı kameranın ne cevap verdiğini gösterir. Sen paylaşmadıkça telefondan çıkmaz.</li>
+</ul>
+
+<h2>Kendi modelini kullanmak</h2>
+<ul>
+  <li>InferCam sabit giriş boyutlu ONNX tespit modellerini çalıştırır; ONNX'e aktarılmış YOLO modelleri de buna dahildir (tespit, poz ve segmentasyon).</li>
+  <li>PyTorch <code>.pt</code> dosyasının önce dışa aktarılması gerekir, örneğin: <code>yolo export model=best.pt format=onnx imgsz=640 dynamic=False</code></li>
+  <li><code>.onnx</code> dosyasını “Model ekle” ile ekle ya da Dosyalar veya AirDrop'tan InferCam ile aç. Kısa bir kontrol modelin hazır olup olmadığını gösterir.</li>
+</ul>
+
+<h2>İndirilen modeller</h2>
+<p>Listedeki modeller doğrudan yayıncısından indirilir. Her model indirilmeden önce lisansını gösterir; lisans koşullarına uymak kullanıcının sorumluluğundadır.</p>
+
+<h2>Gizlilik</h2>
+<p>InferCam hiçbir veri toplamaz. <a href="privacy.html">Gizlilik politikası</a>.</p>
+</section>
+</main>
+</body>
+</html>
